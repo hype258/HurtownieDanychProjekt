@@ -1,0 +1,21 @@
+uniqueid,sprzedaz_id,klient_id,data_id,suma_zwrotu,powod,pracownik_id
+1,1,53,136,12338.96,Wada fabryczna,16
+2,2,18,645,6283.32,Wada fabryczna,4
+3,3,64,697,9281.4,Wada fabryczna,2
+4,4,15,253,9886.4,Wada fabryczna,3
+5,5,75,30,15606.22,Wada fabryczna,7
+6,6,88,620,5334.93,Wada fabryczna,12
+7,7,56,644,3469.79,Wada fabryczna,16
+8,8,86,86,7521.8,Wada fabryczna,1
+9,9,54,356,6915.87,Wada fabryczna,8
+10,10,20,164,8540.72,Wada fabryczna,20
+11,11,61,81,4719.57,Wada fabryczna,12
+12,12,34,400,7415.8,Wada fabryczna,11
+13,13,5,210,10782.46,Wada fabryczna,20
+14,14,44,381,7006.86,Wada fabryczna,10
+15,15,9,133,2736.92,Wada fabryczna,12
+16,16,72,301,6286.1,Wada fabryczna,9
+17,17,45,567,14432.7,Wada fabryczna,8
+18,18,83,426,12236.52,Wada fabryczna,6
+19,19,10,407,4420.96,Wada fabryczna,1
+20,20,13,611,13265.9,Wada fabryczna,15

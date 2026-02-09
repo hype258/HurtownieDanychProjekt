@@ -1,0 +1,201 @@
+id,ulica,numer_domu,miasto,kod_pocztowy
+1,Kopernika,595,Białystok,66-675
+2,Targowa,269,Skierniewice,62-738
+3,Bolesława Krzywoustego,258,Cieszyn,20-061
+4,Mazurska,787,Chełm,86-685
+5,Władysława Łokietka,67,Siemianowice Śląskie,98-515
+6,Powstańców Wielkopolskich,37/66,Chorzów,46-834
+7,Dojazdowa,93,Bartoszyce,46-991
+8,Szkolna,350,Wyszków,70-862
+9,Andersa,744,Żywiec,66-450
+10,Letniskowa,04/59,Piaseczno,81-511
+11,Krasickiego,571,Łomża,07-584
+12,Jodłowa,20/37,Czerwionka-Leszczyny,15-675
+13,Bankowa,797,Szczecinek,63-846
+14,Bociania,34/99,Malbork,77-589
+15,Klonowa,44/08,Tarnowskie Góry,47-449
+16,Orzeszkowej,82/82,Olkusz,65-819
+17,Księżycowa,461,Puławy,38-189
+18,Kościuszki,56/91,Skawina,14-162
+19,Widokowa,605,Starogard Gdański,52-366
+20,Odrzańska,73,Siedlce,38-655
+21,Słoneczna,740,Poznań,18-064
+22,Krótka,379,Polkowice,79-282
+23,Jadwigi,822,Chrzanów,61-913
+24,Majowa,14/13,Chrzanów,34-208
+25,Jana,37,Puławy,80-286
+26,Szymanowskiego,10/63,Opole,22-404
+27,Wałowa,74,Kluczbork,67-719
+28,Widokowa,01,Kędzierzyn-Koźle,42-811
+29,Łanowa,239,Wrocław,38-321
+30,Wiejska,814,Biała Podlaska,77-405
+31,Nowowiejska,44/27,Koszalin,14-327
+32,Tulipanowa,860,Ostrów Wielkopolski,28-077
+33,Wesoła,016,Bełchatów,60-296
+34,Widok,15/12,Białogard,39-498
+35,Lipca,88/03,Głogów,57-784
+36,Popiełuszki,546,Jarocin,90-466
+37,Lipca,46,Sieradz,65-541
+38,Stefana Batorego,19,Płońsk,40-208
+39,Żwirowa,77/54,Tarnów,08-486
+40,Południowa,10,Ostrów Mazowiecka,29-377
+41,Turystyczna,78,Sopot,56-307
+42,Diamentowa,576,Kluczbork,61-963
+43,Zakątek,81/59,Kwidzyn,95-798
+44,Miarki,83,Olkusz,06-394
+45,Składowa,67/35,Zamość,26-186
+46,Jesionowa,762,Śrem,79-578
+47,Rolna,59/29,Płock,56-617
+48,Młyńska,48,Katowice,96-598
+49,Wysoka,867,Piła,80-298
+50,Północna,30,Jaworzno,27-316
+51,Robotnicza,61,Jasło,07-859
+52,Opolska,54/22,Kutno,84-223
+53,Jagiellońska,203,Gdańsk,54-261
+54,Królewska,13,Kielce,31-464
+55,Podwale,91/32,Ostróda,89-233
+56,Sikorskiego,280,Nowa Ruda,21-200
+57,Powstańców Wielkopolskich,184,Radomsko,49-604
+58,Staszica,65,Wołomin,83-031
+59,Narcyzowa,891,Lubliniec,98-847
+60,Kilińskiego,81/26,Chojnice,19-164
+61,Narcyzowa,77,Kętrzyn,73-491
+62,Piekarska,96/69,Szczecin,42-248
+63,Błękitna,09,Łódź,07-057
+64,Kazimierza Wielkiego,80/64,Racibórz,65-406
+65,Zapolskiej,494,Zawiercie,99-491
+66,Morska,937,Starogard Gdański,37-162
+67,Maczka,19,Bielsko-Biała,38-368
+68,Nadbrzeżna,09/45,Piotrków Trybunalski,41-682
+69,Krasińskiego,956,Dąbrowa Górnicza,59-135
+70,Rajska,16/07,Świnoujście,32-680
+71,Wyzwolenia,70/49,Bełchatów,42-655
+72,Sportowa,65,Łódź,60-490
+73,Makuszyńskiego,29/69,Białystok,57-545
+74,Jana,01,Nowa Ruda,89-676
+75,Nadrzeczna,630,Kalisz,38-301
+76,Harcerska,776,Kalisz,16-045
+77,Źródlana,21/96,Kielce,24-444
+78,Gołębia,38/52,Kielce,88-717
+79,Grunwaldzka,27/38,Kwidzyn,52-949
+80,Gajowa,82,Zgorzelec,10-660
+81,Skłodowskiej-Curie,597,Ciechanów,44-355
+82,Źródlana,73/25,Radom,55-092
+83,Hallera,99,Gorzów Wielkopolski,31-424
+84,Sarnia,16/11,Cieszyn,84-976
+85,Brzoskwiniowa,62,Sopot,23-418
+86,Krańcowa,372,Gorzów Wielkopolski,24-497
+87,Wałowa,77/38,Gniezno,45-540
+88,Wojska Polskiego,224,Kędzierzyn-Koźle,72-655
+89,Makowa,33/18,Leszno,02-812
+90,Pomorska,398,Kraków,02-287
+91,Sadowa,15,Świdnik,10-558
+92,Spółdzielcza,792,Zielona Góra,69-924
+93,Kielecka,671,Poznań,66-269
+94,Parkowa,71/55,Chełm,56-185
+95,Wyzwolenia,047,Mielec,10-539
+96,Wiązowa,83,Poznań,03-472
+97,Zwycięstwa,46,Bielawa,26-301
+98,Sadowa,25/48,Rumia,15-439
+99,Ściegiennego,11/25,Starogard Gdański,41-916
+100,Skargi,764,Świdnica,09-314
+101,Sikorskiego,501,Elbląg,61-866
+102,Cyprysowa,83,Sandomierz,59-773
+103,Rzemieślnicza,63,Dąbrowa Górnicza,89-772
+104,Wojciecha,86,Płock,09-675
+105,Brzoskwiniowa,157,Inowrocław,43-486
+106,Chopina,99,Szczytno,06-565
+107,Bydgoska,83,Zielona Góra,52-502
+108,Kościuszki,946,Września,94-929
+109,Wąska,86/48,Katowice,44-340
+110,Akacjowa,69,Wyszków,90-490
+111,Rolnicza,637,Konin,26-766
+112,Kreta,211,Bartoszyce,88-795
+113,Środkowa,713,Sochaczew,83-359
+114,Poznańska,59/69,Pabianice,24-383
+115,Przechodnia,37/06,Lubin,28-386
+116,Wilcza,75,Ostróda,69-088
+117,Okrężna,079,Knurów,75-064
+118,Młynarska,672,Inowrocław,80-457
+119,Plater,68,Białogard,05-514
+120,Zielna,43/78,Tarnów,13-467
+121,Śląska,186,Katowice,56-793
+122,Wiosenna,603,Radom,13-462
+123,Broniewskiego,255,Nowy Sącz,18-086
+124,Floriana,31,Jastrzębie-Zdrój,39-614
+125,Koralowa,18,Oleśnica,56-468
+126,Wróblewskiego,98,Tarnobrzeg,67-272
+127,Majowa,14/93,Szczecinek,36-338
+128,Kasprowicza,43,Pabianice,07-018
+129,Morcinka,51,Żory,10-538
+130,Krasińskiego,51/47,Reda,51-179
+131,Śląska,43,Tarnowskie Góry,18-938
+132,Orkana,40/79,Gorlice,84-756
+133,Cisowa,00/85,Kościerzyna,96-073
+134,Orzechowa,301,Szczecin,32-384
+135,Bałtycka,072,Kłodzko,84-809
+136,Powstańców Śląskich,318,Jarocin,54-782
+137,Glówna,98,Szczecin,70-110
+138,Zdrojowa,08/48,Tarnowskie Góry,76-717
+139,Plażowa,41,Jelenia Góra,34-061
+140,Zacisze,41/39,Wałbrzych,28-541
+141,Zwycięstwa,653,Suwałki,82-265
+142,Wojska Polskiego,87/85,Łomża,66-232
+143,Batalionów Chłopskich,34,Łowicz,57-954
+144,Żeglarska,99/13,Tarnobrzeg,63-354
+145,Kamienna,64,Lubartów,61-715
+146,Wyzwolenia,616,Skarżysko-Kamienna,79-779
+147,Składowa,89/35,Lubliniec,58-935
+148,Koralowa,58/76,Nowa Ruda,78-894
+149,Jałowcowa,56/47,Starogard Gdański,26-858
+150,Przechodnia,46,Żary,50-001
+151,Niecała,41/06,Opole,41-011
+152,Szkolna,38/22,Kętrzyn,25-156
+153,Jana III Sobieskiego,63,Poznań,90-493
+154,Cisowa,63/21,Zielona Góra,03-011
+155,Sienkiewicza,157,Żory,61-399
+156,Urocza,01,Słupsk,40-669
+157,Miarki,179,Czechowice-Dziedzice,01-888
+158,Grzybowa,425,Biłgoraj,32-748
+159,Kruczkowskiego,150,Wałcz,59-768
+160,Słowianska,17,Otwock,24-856
+161,Miodowa,29,Sandomierz,50-836
+162,Owocowa,690,Białogard,71-946
+163,Irysowa,436,Zielona Góra,67-056
+164,Młynarska,84,Siedlce,82-663
+165,Chmielna,309,Gorlice,44-974
+166,Wschodnia,21/01,Tychy,73-010
+167,Boczna,624,Dzierżoniów,10-134
+168,Lipowa,79,Skawina,76-386
+169,Rzeczna,12/08,Czerwionka-Leszczyny,66-707
+170,Reymonta,073,Świdnik,06-616
+171,Irysowa,643,Sochaczew,31-964
+172,Tylna,49/40,Lublin,84-043
+173,Szpitalna,91,Grudziądz,26-658
+174,Dobra,90/14,Wołomin,84-846
+175,Głowackiego,660,Tomaszów Mazowiecki,09-699
+176,Działkowa,13/34,Tarnowskie Góry,34-083
+177,Nadrzeczna,07,Rumia,14-248
+178,Tulipanowa,13/62,Marki,43-898
+179,Lubelska,27/55,Bielsko-Biała,73-716
+180,Handlowa,259,Kluczbork,01-888
+181,Pułaskiego,91,Bełchatów,95-894
+182,Bolesława Chrobrego,920,Kwidzyn,03-305
+183,Krańcowa,52,Świecie,47-303
+184,Słowianska,25,Zambrów,69-358
+185,Mazurska,625,Katowice,13-051
+186,Widok,83/27,Wałcz,96-472
+187,Wrocławska,03/13,Konin,45-687
+188,Strażacka,78,Toruń,80-045
+189,Wierzbowa,98,Piotrków Trybunalski,73-272
+190,Brzozowa,78,Suwałki,20-929
+191,Zapolskiej,00,Świętochłowice,72-664
+192,Osiedlowa,995,Stargard Szczeciński,13-364
+193,Truskawkowa,524,Mysłowice,37-494
+194,Magnoliowa,97/49,Wrocław,70-436
+195,Miła,92/24,Skarżysko-Kamienna,66-055
+196,Kazimierza Wielkiego,30/86,Oświęcim,40-485
+197,Słowicza,136,Lubliniec,65-041
+198,Mokra,28,Ciechanów,40-017
+199,Piaskowa,37/72,Wieluń,81-657
+200,Zakole,85,Włocławek,99-200
