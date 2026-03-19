@@ -13,7 +13,7 @@ ctk.set_default_color_theme("blue")
 class WarehouseApp(ctk.CTk):
     def __init__(self):
         super().__init__()
-        self.title("System BI - Zarządzanie Hurtownią v3.0 (OLAP/OLTP)")
+        self.title("System BI - Zarządzanie Hurtownią (OLAP/OLTP)")
         self.geometry("1300x900")
 
         self.db_config = {
@@ -27,7 +27,7 @@ class WarehouseApp(ctk.CTk):
         self.grid_columnconfigure(1, weight=1)
         self.grid_rowconfigure(0, weight=1)
 
-        # --- Sidebar ---
+        # Sidebar 
         self.navigation_frame = ctk.CTkFrame(self, corner_radius=0)
         self.navigation_frame.grid(row=0, column=0, sticky="nsew")
 
@@ -51,7 +51,7 @@ class WarehouseApp(ctk.CTk):
         ctk.CTkButton(self.navigation_frame, text="Dashboard Wykresów", fg_color="#1f538d",
                       command=self.refresh_dashboard).pack(pady=5, padx=20)
 
-        # NOWOŚĆ: Pivot Table / Drill-down
+        
         ctk.CTkButton(self.navigation_frame, text="Tabela Pivot (OLAP)", fg_color="green", hover_color="#006400",
                       command=self.show_olap_analysis).pack(pady=5, padx=20)
 
@@ -83,7 +83,7 @@ class WarehouseApp(ctk.CTk):
     def clear_main_frame(self):
         for widget in self.main_frame.winfo_children(): widget.destroy()
 
-    # --- OLAP: PIVOT TABLE & DRILL-DOWN ---
+    #  OLAP: PIVOT TABLE & DRILL-DOWN 
     def show_olap_analysis(self):
         self.clear_main_frame()
         param_frame = ctk.CTkFrame(self.main_frame)
@@ -119,7 +119,7 @@ class WarehouseApp(ctk.CTk):
         cols = ("Suma Sprzedaży", "Liczba Transakcji")
         self.olap_tree = ttk.Treeview(tree_frame, columns=cols, show='tree headings')
 
-        # --- KLUCZOWA POPRAWKA: Ustawienie szerokości kolumny drzewa ---
+        
         self.olap_tree.column("#0", width=300, minwidth=200)
         self.olap_tree.heading("#0", text="Wymiar (Drill-down / Pivot)")
 
@@ -128,7 +128,7 @@ class WarehouseApp(ctk.CTk):
 
         self.olap_tree.pack(fill="both", expand=True)
 
-        # Tag dla podsumowania
+        # podsumowanie
         self.olap_tree.tag_configure('total', background='#1a1a1a', foreground='#ffcc00', font=('Arial', 10, 'bold'))
 
         self.olap_tree.bind("<Double-1>", self.on_double_click)
@@ -154,14 +154,13 @@ class WarehouseApp(ctk.CTk):
             d_f, d_t = self.date_from.get(), self.date_to.get()
 
             if grouping == "Miasto > Region":
-                # Teraz Miasto jest rodzicem (dim1), a Region dzieckiem (dim2)
+                
                 dim1, dim2 = "sk.miasto", "r.nazwa"
                 joins = "JOIN sklep sk ON s.sklep_id = sk.id JOIN region r ON sk.region_id = r.id"
             else:
                 dim1, dim2 = "rodz.nazwa", "p.nazwa"
                 joins = "JOIN szczegoly_sprzedazy ss ON ss.sprzedaz_id = s.id JOIN produkt p ON ss.produkt_id = p.id JOIN rodzaj rodz ON p.rodzaj_id = rodz.id"
 
-            # DODANO: GROUPING(dim) - to pozwala bezbłędnie odróżnić rodzica od dziecka
             query = f"""
             SELECT 
                 {dim1} AS poziom1, 
@@ -209,7 +208,7 @@ class WarehouseApp(ctk.CTk):
         except Exception as e:
             messagebox.showerror("Błąd OLAP", f"Szczegóły: {e}")
 
-    # --- POZOSTAŁE FUNKCJE (OLTP & CHARTS) ---
+    
     def show_sales(self, search_query=None):
         self.clear_main_frame()
         top_bar = ctk.CTkFrame(self.main_frame)
@@ -223,10 +222,9 @@ class WarehouseApp(ctk.CTk):
         cols = ("ID", "Klient", "Produkt", "Miasto", "Suma", "Data")
         self.tree = ttk.Treeview(tree_frame, columns=cols, show='headings')
 
-        # --- MODYFIKACJA TUTAJ ---
         for col in cols:
             self.tree.heading(col, text=col, command=lambda c=col: self.sort_column(c, False))
-        # -------------------------
+       
 
         self.tree.pack(fill="both", expand=True)
 
@@ -296,7 +294,7 @@ class WarehouseApp(ctk.CTk):
         qty_ent = ctk.CTkEntry(dialog);
         qty_ent.pack()
 
-        # --- Fragment wewnątrz Twojej metody otwierającej okno (np. opendialog) ---
+     
 
         def save():
             try:
@@ -322,8 +320,7 @@ class WarehouseApp(ctk.CTk):
                 if product_name in p_map:
                     pid = p_map[product_name]
                 else:
-                    # Używamy fetch_db_data do INSERTU z klauzulą RETURNING,
-                    # aby od razu dostać ID bez drugiego zapytania
+                    
                     res = self.fetch_db_data(
                         "INSERT INTO produkt (nazwa, rodzaj_id) VALUES (%s, 1) RETURNING id",
                         (product_name,)
@@ -331,8 +328,7 @@ class WarehouseApp(ctk.CTk):
                     if res:
                         pid = res[0][0]
                         p_map[product_name] = pid
-                        # WAŻNE: Jeśli Twoja klasa ma metodę commit, wywołaj ją tutaj:
-                        # self.conn.commit()
+                        
                     else:
                         messagebox.showerror("Błąd", "Baza nie zwróciła ID dla nowego produktu.")
                         return
@@ -373,12 +369,12 @@ class WarehouseApp(ctk.CTk):
         # Pobieramy dane z drzewa
         data = [(self.tree.set(child, col), child) for child in self.tree.get_children('')]
 
-        # Próba inteligentnego sortowania (liczbowo vs tekstowo)
+       
         try:
-            # Próbujemy rzutować na float (usuwamy ewentualne jednostki jak ' PLN')
+            
             data.sort(key=lambda x: float(x[0].split()[0].replace(',', '')), reverse=reverse)
         except (ValueError, IndexError):
-            # Jeśli to tekst (np. Nazwisko lub Miasto), sortujemy standardowo
+            
             data.sort(reverse=reverse)
 
         # Reorganizacja wierszy w widoku
@@ -398,7 +394,7 @@ class WarehouseApp(ctk.CTk):
         self.clear_main_frame()
         v = self.chart_selector.get()
 
-        # Zmieniamy konfigurację dla pierwszej opcji (Udział Miast)
+        # Zmieniamy konfigurację dla pierwszej opcji
         configs = {
             "Udział Miast (Obrót)": (
                 "SELECT sk.miasto, SUM(s.suma_transakcji) FROM sprzedaz s JOIN sklep sk ON s.sklep_id = sk.id GROUP BY sk.miasto ORDER BY 2 DESC",
