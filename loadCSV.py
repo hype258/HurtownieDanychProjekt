@@ -22,8 +22,7 @@ ordered_tables = [
 def clear_database(cur, conn):
     """Czyści wszystkie tabele przed załadowaniem nowych danych"""
     print("Czyszczenie bazy danych...")
-    # Odwracamy kolejność tabel przy usuwaniu, żeby nie naruszyć więzów spójności,
-    # lub używamy CASCADE. Tu użyjemy listy tabel.
+  
     tables_to_clear = ", ".join(ordered_tables)
     try:
         cur.execute(f"TRUNCATE TABLE {tables_to_clear} RESTART IDENTITY CASCADE;")
